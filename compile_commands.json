@@ -1,0 +1,326 @@
+[
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/slisp_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/slisp.dir/slisp_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "output": "CMakeFiles/slisp.dir/tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/expression.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "output": "CMakeFiles/slisp.dir/expression.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/environment.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "output": "CMakeFiles/slisp.dir/environment.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "output": "CMakeFiles/slisp.dir/interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/slisp_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/slisp.dir/slisp.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/slisp.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/slisp.cpp",
+  "output": "CMakeFiles/slisp.dir/slisp.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/sldraw_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/sldraw.dir/sldraw_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "output": "CMakeFiles/sldraw.dir/tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/expression.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "output": "CMakeFiles/sldraw.dir/expression.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/environment.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "output": "CMakeFiles/sldraw.dir/environment.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "output": "CMakeFiles/sldraw.dir/interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/qgraphics_arc_item.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "output": "CMakeFiles/sldraw.dir/qgraphics_arc_item.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/message_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "output": "CMakeFiles/sldraw.dir/message_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/canvas_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "output": "CMakeFiles/sldraw.dir/canvas_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/repl_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "output": "CMakeFiles/sldraw.dir/repl_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/qt_interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "output": "CMakeFiles/sldraw.dir/qt_interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/main_window.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "output": "CMakeFiles/sldraw.dir/main_window.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/sldraw_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/sldraw.dir/sldraw.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/sldraw.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/sldraw.cpp",
+  "output": "CMakeFiles/sldraw.dir/sldraw.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/unittests_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/unittests.dir/unittests_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "output": "CMakeFiles/unittests.dir/tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/expression.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "output": "CMakeFiles/unittests.dir/expression.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/environment.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "output": "CMakeFiles/unittests.dir/environment.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "output": "CMakeFiles/unittests.dir/interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/unittests.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/unittests.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/unittests.cpp",
+  "output": "CMakeFiles/unittests.dir/unittests.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/test_interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_interpreter.cpp",
+  "output": "CMakeFiles/unittests.dir/test_interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/test_tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_tokenize.cpp",
+  "output": "CMakeFiles/unittests.dir/test_tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_autogen/include -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -o CMakeFiles/unittests.dir/test_types.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_types.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_types.cpp",
+  "output": "CMakeFiles/unittests.dir/test_types.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/test_gui_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/test_gui.dir/test_gui_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/test_gui.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_gui.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_gui.cpp",
+  "output": "CMakeFiles/test_gui.dir/test_gui.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/qgraphics_arc_item.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "output": "CMakeFiles/test_gui.dir/qgraphics_arc_item.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/message_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "output": "CMakeFiles/test_gui.dir/message_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/canvas_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "output": "CMakeFiles/test_gui.dir/canvas_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/repl_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "output": "CMakeFiles/test_gui.dir/repl_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/qt_interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "output": "CMakeFiles/test_gui.dir/qt_interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/main_window.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "output": "CMakeFiles/test_gui.dir/main_window.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "output": "CMakeFiles/test_gui.dir/tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/expression.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "output": "CMakeFiles/test_gui.dir/expression.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/environment.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "output": "CMakeFiles/test_gui.dir/environment.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_gui.dir/interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "output": "CMakeFiles/test_gui.dir/interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_message_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_message.dir/test_message_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_message_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_message_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/test_message.dir/test_message_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_message_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_message.dir/test_message.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_message.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/test_message.cpp",
+  "output": "CMakeFiles/test_message.dir/test_message.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/test_message_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/test_message.dir/message_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "output": "CMakeFiles/test_message.dir/message_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/unittests_gui_autogen/mocs_compilation.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/mocs_compilation.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/unittests_gui_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/unittests_gui.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/unittests_gui.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/unittests_gui.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/unittests_gui.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/qgraphics_arc_item.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qgraphics_arc_item.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/qgraphics_arc_item.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/message_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/message_widget.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/message_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/canvas_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/canvas_widget.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/canvas_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/repl_widget.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/repl_widget.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/repl_widget.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/qt_interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/qt_interpreter.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/qt_interpreter.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/main_window.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/main_window.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/main_window.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/tokenize.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/tokenize.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/tokenize.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/expression.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/expression.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/expression.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/environment.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/environment.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/environment.cpp.o"
+},
+{
+  "directory": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build",
+  "command": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_TESTCASE_BUILDDIR=\\\"/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build\\\" -DQT_TESTLIB_LIB -DQT_WIDGETS_LIB -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai -I/Users/rafayhai/ece3574-sp25-proj3-rafayhai/build/unittests_gui_autogen/include -iframework /usr/local/opt/qt@5/lib -isystem /usr/local/opt/qt@5/lib/QtWidgets.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtGui.framework/Headers -isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/System/Library/Frameworks/OpenGL.framework/Headers -isystem /usr/local/opt/qt@5/lib/QtCore.framework/Headers -isystem /usr/local/opt/qt@5/./mkspecs/macx-clang -isystem /usr/local/opt/qt@5/lib/QtTest.framework/Headers -std=gnu++11 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk -mmacosx-version-min=15.3 -fPIC -o CMakeFiles/unittests_gui.dir/interpreter.cpp.o -c /Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "file": "/Users/rafayhai/ece3574-sp25-proj3-rafayhai/interpreter.cpp",
+  "output": "CMakeFiles/unittests_gui.dir/interpreter.cpp.o"
+}
+]
